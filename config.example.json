@@ -1,0 +1,9 @@
+{
+  "api_key": "你的DeepSeek API Key",
+  "model": "deepseek-v4-flash",
+  "api_url": "https://api.deepseek.com/v1",
+  "admin_password": "admin888",
+  "free_daily_limit": 10,
+  "vip_daily_limit": 200,
+  "allow_register": true
+}
